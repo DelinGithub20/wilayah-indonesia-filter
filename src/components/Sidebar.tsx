@@ -1,4 +1,3 @@
-import React from 'react'
 import type { Region } from '../types/region';
 
 interface sidebarProps {

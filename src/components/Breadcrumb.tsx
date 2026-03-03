@@ -1,5 +1,3 @@
-import React from 'react'
-
 export const Breadcrumb = ({ path }: { path: string[] }) => (
   <header className="p-6 bg-white border-b border-slate-200 shadow-sm">
     <nav className="breadcrumb text-sm font-semibold text-blue-500 flex gap-2">
